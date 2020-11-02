@@ -41,3 +41,5 @@ All the things from `babsma_lu` adding
 'SPHERICAL:' <T/F>
 <some numbers I don't know what they are>
 ```
+
+The output columns are wavelength, normalized flux, and something else that might be an overall flux
