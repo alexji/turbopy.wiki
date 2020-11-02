@@ -30,6 +30,8 @@ All the things from `babsma_lu` adding
 ```
 'INTENSITY/FLUX': <Use Flux for synthetic spectrum>
 'COS(THETA)': <use '1.00'>
+'MODELOPAC:' <path to the file from babsma_lu>
+'RESULTFILE:' <path to synthetic spectrum output>
 'INDIVIDUAL ABUNDANCES': '<number of abundances>'
 <Z> <xfe, I think>
 'ISOTOPES:'
