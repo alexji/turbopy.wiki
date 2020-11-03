@@ -42,4 +42,8 @@ All the things from `babsma_lu` adding
 <some numbers I don't know what they are>
 ```
 
-The output columns are wavelength, normalized flux, and something else that might be an overall flux
+The default output columns are wavelength, normalized flux, and an overall flux
+
+A note on `input.f` as I was reading (move later)
+* `'SCATTFRAC'` is a value between 0.0 and 1.0 that determines the fraction of line opacity that is scattering rather than absorption. The default is 0.0. I don't understand how this works exactly, I guess it is to allow scattering in the line rather than as pure absorption, but it just gets put in arbitrarily?
+
